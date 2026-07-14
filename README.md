@@ -64,7 +64,7 @@ It enables users to analyze:
 
 ## Booking Value Trend
 
-![Booking Value Trend](booking-value-trend.png)
+![Booking Value Trend](Booking-value-trend.png)
 
 ---
 
